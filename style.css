@@ -1,0 +1,18 @@
+:root{color-scheme:dark;--ink:#f3efe7;--soft:#b9bfc9;--line:#ffffff2b;--gold:#e6cfa8}
+*{box-sizing:border-box}
+body{margin:0;background:#131820;color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:2;font-size:17px}
+a{color:var(--gold);text-underline-offset:.25em}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.hero{min-height:88svh;display:grid;align-content:start;justify-items:center;text-align:center;padding:16svh 24px 0;background:linear-gradient(#13182033 55%,#131820),url(flower.jpg) center 62%/cover}
+h1{font-weight:500;font-size:clamp(2rem,7vw,3.4rem);letter-spacing:.14em;margin:0;line-height:1.4;text-shadow:0 2px 24px #000a;text-wrap:balance}
+.hero p{margin:.8em 0 0;letter-spacing:.08em;text-shadow:0 1px 14px #000c}
+main{max-width:38rem;margin:0 auto;padding:56px 24px 96px}
+h2{font-weight:500;font-size:1.25rem;letter-spacing:.08em;margin:2.8em 0 .6em;padding-bottom:.4em;border-bottom:1px solid var(--line)}
+main>h2:first-child{margin-top:0}
+ul{padding-left:1.2em}
+footer{border-top:1px solid var(--line);padding:28px 24px 48px;text-align:center;color:var(--soft);font-size:.9rem}
+.plain{padding-top:72px}.plain h1{font-size:1.8rem;letter-spacing:.08em;margin-bottom:1.2em;text-shadow:none}
+.hero p{text-wrap:balance}
+@media(min-width:760px){
+.hero{min-height:78vh;align-content:center;justify-items:start;text-align:left;padding:0 0 0 max(24px,calc(50vw - 34rem));background:linear-gradient(#0000 70%,#131820),linear-gradient(90deg,#131820 48%,#13182000 68%),url(flower.jpg) right 58%/54vw auto no-repeat #131820}
+}
